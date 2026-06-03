@@ -1,0 +1,10 @@
+com\observaacao\observaacao\Repository\SolicitacaoRepository.class
+com\observaacao\observaacao\Enum\Categoria.class
+com\observaacao\observaacao\Enum\Prioridade.class
+com\observaacao\observaacao\Model\SolicitacaoModel.class
+com\observaacao\observaacao\Controller\SolicitacaoController.class
+com\observaacao\observaacao\Enum\StatusSolicitacao.class
+com\observaacao\observaacao\ObservaAcaoApplication.class
+com\observaacao\observaacao\Service\SolicitacaoService.class
+com\observaacao\observaacao\Repository\HistoricoStatusRepository.class
+com\observaacao\observaacao\Model\HistoricoStatusModel.class
